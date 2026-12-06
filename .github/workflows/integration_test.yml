@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: koji-1009/setup-flutter@8f106e1c7792616749847d16dc855d5e5b7c655c # v1.4.3
-      - uses: koji-1009/boot-simctl@59420d2a1284d7c4227e19e9bab3e11172c883a4 # v1.2.1
+      - uses: koji-1009/boot-simctl@41cacc4778c2592792258dc143e980682b5108d8 # v1.3.0
         with:
           device: iPhone
           os: "26"
